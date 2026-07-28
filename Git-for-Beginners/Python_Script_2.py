@@ -1,0 +1,1 @@
+print("This script is called Python_Script_2.py")
