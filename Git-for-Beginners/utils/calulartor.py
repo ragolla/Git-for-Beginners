@@ -1,2 +1,7 @@
 def add_nums(a,b):
     return a + b
+
+def divide_nums(a,b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
