@@ -7,3 +7,7 @@ def divide_nums(a,b):
     return a / b
 def subtract_nums(a,b):
     return a - b
+
+print("Addition of 5 and 3 is:", add_nums(5, 3))
+print("Division of 10 by 2 is:", divide_nums(10, 2));
+print("Subtraction of 10 and 5 is:", subtract_nums(10, 5))
