@@ -11,3 +11,5 @@ def subtract_nums(a,b):
 print("Addition of 5 and 3 is:", add_nums(5, 3))
 print("Division of 10 by 2 is:", divide_nums(10, 2));
 print("Subtraction of 10 and 5 is:", subtract_nums(10, 5))
+print("Division of 10 by 0 is:", divide_nums(10, 0));
+print("Addition of 10 and 20 Ravi1234 is:", add_nums(10, 20))
